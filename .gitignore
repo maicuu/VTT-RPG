@@ -1,0 +1,62 @@
+# =========================
+# Sistema Operacional e IDEs
+# =========================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+.workspace/
+
+# =========================
+# Frontend (React + Tauri)
+# =========================
+# Dependências do Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Builds do React e Variáveis de Ambiente
+dist/
+build/
+.env
+.env.local
+
+# Builds do Rust (Motor do Tauri)
+frontend/src-tauri/target/
+frontend/src-tauri/gen/
+
+# =========================
+# Backend (Java + Spring Boot)
+# =========================
+# Compilados e Empacotamentos
+*.class
+*.jar
+*.war
+*.ear
+
+# Diretório de Build do Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Logs
+*.log
+
+# Arquivos de IDEs Java (Eclipse/STS)
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
